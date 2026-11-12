@@ -1,0 +1,1 @@
+Made by [Farmstead](https://farmsteadminecraft.online) · [Modrinth](https://modrinth.com/mod/farmstead-footprints) · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/farmstead-footprints) · [Source](https://github.com/shtanko-michael/farmstead-footprints) · [Issues](https://github.com/shtanko-michael/farmstead-footprints/issues)
